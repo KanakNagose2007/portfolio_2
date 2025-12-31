@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ================= BASIC SETTINGS ================= -->
+  <meta charset="UTF-8"> <!-- Character encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive design -->
+  <title>Kanak Nagose | Portfolio</title>
+
+  <!-- ================= BOOTSTRAP CSS ================= -->
+  <!-- Used for grid system, cards, navbar, responsiveness -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ================= ICONS ================= -->
+  <!-- Bootstrap icons + Devicons for skills -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- ================= AOS ANIMATION ================= -->
+  <!-- For scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- ================= GOOGLE FONT ================= -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ================= CUSTOM CSS ================= -->
+  <style>
+    /* Global body design */
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+      color:#f8fafc;
+    }
+
+    /* Navbar styling */
+    .navbar{
+      background:#0b0f2f;
+    }
+    .navbar-brand,.nav-link{
+      color:#a78bfa !important;
+      font-weight:500;
+    }
+    .nav-link:hover{
+      color:#38bdf8 !important;
+    }
+
+    /* Section spacing */
+    section{
+      padding:80px 0;
+    }
+
+    /* Section title style */
+    .section-title{
+      text-align:center;
+      font-weight:700;
+      color:#a78bfa;
+      margin-bottom:40px;
+    }
+
+    /* Hero section height */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+    }
+
+    /* Profile image */
+    .profile-img{
+      width:260px;
+      height:260px;
+      object-fit:cover;
+      border-radius:50%;
+      border:5px solid #a78bfa;
+      box-shadow:0 0 40px rgba(167,139,250,.6);
+    }
+
+    /* Social icons */
+    .social-icons a{
+      font-size:1.8rem;
+      margin-right:15px;
+      color:#38bdf8;
+    }
+    .social-icons a:hover{
+      color:#a78bfa;
+    }
+
+    /* Career objective box */
+    .career-box{
+      background:#0b102f;
+      border:2px solid #a78bfa;
+      border-radius:16px;
+      padding:35px;
+      max-width:850px;
+      margin:auto;
+      box-shadow:0 20px 40px rgba(56,189,248,.25);
+    }
+
+    /* Skills layout */
+    .skills-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+      gap:30px;
+      text-align:center;
+    }
+    .skills-grid i{
+      font-size:3rem;
+      color:#38bdf8;
+      transition:.3s;
+    }
+    .skills-grid i:hover{
+      transform:scale(1.2);
+      color:#a78bfa;
+    }
+
+    /* Card design (Projects) */
+    .card{
+      background:#0b102f;
+      border:1px solid #334155;
+      border-radius:18px;
+      color:#e5e7eb;
+      transition:.4s;
+    }
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 25px 50px rgba(167,139,250,.5);
+    }
+
+    /* Footer */
+    footer{
+      background:#020617;
+      padding:20px;
+      text-align:center;
+      color:#c7d2fe;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Kanak Nagose</a>
+
+    <!-- Mobile toggle button -->
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">Career</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <h1 class="fw-bold">Hi, I'm <span style="color:#38bdf8">Kanak Nagose</span></h1>
+        <p class="lead">Frontend / Web Developer</p>
+        <p>Nagpur | kanaknagose@gmail.com</p>
+
+        <!-- Social links -->
+        <div class="social-icons">
+          <a href="https://www.linkedin.com" target="_blank"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com" target="_blank"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 text-center" data-aos="fade-left">
+        <img src="profile.jpeg" alt="Profile" class="profile-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAREER OBJECTIVE ================= -->
+<section id="about">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title">Career Objective</h2>
+    <div class="career-box">
+      <p class="text-center">
+         Passionate Web Developer focused on building modern, responsive and user-friendly applications.
+      </p>
+      <ul>
+        <li> Build responsive and interactive websites</li>
+        <li> Learn and implement modern technologies</li>
+        <li> Solve real-world problems with clean UI</li>
+        <li> Work collaboratively in development teams</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+         <div><i class="devicon-c-plain"></i><h6>C</h6></div>
+      <div><i class="devicon-cplusplus-plain"></i><h6>C++</h6></div>
+      <div><i class="devicon-html5-plain"></i><h6>HTML</h6></div>
+      <div><i class="devicon-css3-plain"></i><h6>CSS</h6></div>
+      <div><i class="devicon-javascript-plain"></i><h6>JavaScript</h6></div>
+      <div><i class="devicon-react-original"></i><h6>React</h6></div>
+        <div><i class="devicon-bootstrap-plain"></i><h6>Bootstrap</h6></div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title">Projects</h2>
+    <div class="row">
+
+      <!-- CampusVote -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 text-center">
+          <img src="campusvote.png" class="img-fluid rounded mb-3">
+          <h4>CampusVote</h4>
+          <p>Secure digital voting system for college elections.</p>
+        </div>
+      </div>
+
+      <!-- HotelEase -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 text-center">
+          <img src="hotelease.png" class="img-fluid rounded mb-3">
+          <h4>HotelEase Website</h4>
+          <p>Hotel management website for booking & services using Bootstrap.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container text-center" data-aos="fade-up">
+    <h2 class="section-title">Contact</h2>
+    <p><strong>Phone:</strong> +91 9579160802</p>
+    <p><strong>Email:</strong> kanaknagose@gmail.com</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2025 Kanak Nagose | All Rights Reserved</p>
+</footer>
+
+<!-- ================= JS FILES ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- Initialize animation -->
+<script>
+  AOS.init({
+    duration:1000,
+    once:true
+  });
+</script>
+
+</body>
+</html>
